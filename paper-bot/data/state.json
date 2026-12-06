@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "runCount": 115,
-  "lastAttemptAt": 1796494841605,
-  "lastSuccessAt": 1796494841605,
+  "runCount": 116,
+  "lastAttemptAt": 1796516279281,
+  "lastSuccessAt": 1796516279281,
   "lastError": null,
-  "gapCount": 114,
+  "gapCount": 115,
   "maxGapMs": 91287204,
   "initialPrice": 94.83,
   "market": {
-    "price": 56.79,
-    "quotedAt": 1796494839767,
-    "fetchedAt": 1796494841594,
+    "price": 56.89,
+    "quotedAt": 1796516277437,
+    "fetchedAt": 1796516279270,
     "source": "Coinbase Exchange"
   },
   "signal": {
     "ready": false,
-    "bar": 1796494500,
+    "bar": 1796515800,
     "checks": [
       {
         "name": "Upward trend",
@@ -29,17 +29,17 @@
       },
       {
         "name": "Volume",
-        "detail": "0.86× average · requires 1.10×",
-        "pass": false
+        "detail": "1.25× average · requires 1.10×",
+        "pass": true
       },
       {
         "name": "No large chase",
-        "detail": "-0.63% six-bar move · maximum 5%",
-        "pass": false
+        "detail": "1.00% six-bar move · maximum 5%",
+        "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.19% from close · maximum 1%",
+        "detail": "0.16% from close · maximum 1%",
         "pass": true
       }
     ],
@@ -54,11 +54,11 @@
     "fees": 0.47156739327425656,
     "enabled": true,
     "halted": "",
-    "day": "2026-12-05",
+    "day": "2026-12-06",
     "dayStart": 196.71756369814457,
     "dayEntries": 0,
     "peak": 200,
-    "lastBar": 1796494500,
+    "lastBar": 1796515800,
     "cooldownUntil": 1795131949729,
     "history": [
       {
@@ -519,6 +519,10 @@
       },
       {
         "t": 1796494841605,
+        "v": 196.71756369814457
+      },
+      {
+        "t": 1796516279281,
         "v": 196.71756369814457
       }
     ],
