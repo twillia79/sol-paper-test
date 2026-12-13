@@ -1,15 +1,15 @@
 {
   "mode": "paper-only",
   "background": true,
-  "asOf": 1797096271305,
-  "lastAttemptAt": 1797096271303,
-  "lastSuccessAt": 1797096271303,
+  "asOf": 1797145091028,
+  "lastAttemptAt": 1797145091025,
+  "lastSuccessAt": 1797145091025,
   "status": "active",
   "error": null,
-  "runCount": 130,
-  "gapCount": 129,
+  "runCount": 131,
+  "gapCount": 130,
   "maxGapMs": 91287204,
-  "price": 57.75,
+  "price": 57.97,
   "source": "Coinbase Exchange",
   "equity": 196.18145332502033,
   "net": -3.8185466749796717,
@@ -17,15 +17,15 @@
   "fees": 0.6304356669759891,
   "cash": 196.18145332502033,
   "position": null,
-  "decision": "Upward trend condition not met.",
+  "decision": "Breakout condition not met.",
   "signal": {
     "ready": false,
-    "bar": 1797095700,
+    "bar": 1797144600,
     "checks": [
       {
         "name": "Upward trend",
         "detail": "9-bar EMA above 21-bar EMA",
-        "pass": false
+        "pass": true
       },
       {
         "name": "Breakout",
@@ -34,8 +34,8 @@
       },
       {
         "name": "Volume",
-        "detail": "1.23× average · requires 1.10×",
-        "pass": true
+        "detail": "0.27× average · requires 1.10×",
+        "pass": false
       },
       {
         "name": "No large chase",
@@ -44,13 +44,13 @@
       },
       {
         "name": "Price drift",
-        "detail": "0.05% from close · maximum 1%",
+        "detail": "0.17% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Upward trend condition not met."
+    "reason": "Breakout condition not met."
   },
-  "buyHoldReference": 121.79689971527998,
+  "buyHoldReference": 122.26088790467152,
   "buyHoldCostsIncluded": false,
   "config": {
     "stake": 20,
@@ -582,6 +582,10 @@
     },
     {
       "t": 1797096271303,
+      "v": 196.18145332502033
+    },
+    {
+      "t": 1797145091025,
       "v": 196.18145332502033
     }
   ],
