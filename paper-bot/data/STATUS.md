@@ -4,15 +4,15 @@ Status: **active**. No real orders or wallet access.
 
 | Metric | Value |
 | --- | --- |
-| Simulated equity | $196.18 |
-| Net P/L | $-3.82 |
+| Simulated equity | $195.90 |
+| Net P/L | $-4.10 |
 | Realized P/L | $-3.82 |
-| Assumed fees paid | $0.63 |
-| Cash | $196.18 |
-| Last successful observation | 2026-12-16T14:20:30.681Z |
-| Last attempt | 2026-12-16T14:20:30.681Z |
-| Observations with a gap over 10 minutes | 135 |
+| Assumed fees paid | $0.71 |
+| Cash | $176.10 |
+| Last successful observation | 2026-12-16T22:14:40.948Z |
+| Last attempt | 2026-12-16T22:14:40.948Z |
+| Observations with a gap over 10 minutes | 136 |
 
-Decision: Upward trend condition not met.
+Decision: Paper entry: volume breakout.
 
 The scheduler can be late or skip runs. Stops are evaluated at the next observed price; no missed fills are invented. Indicative SOL/USD prices can differ from on-chain swaps. Profitability is unproven.
