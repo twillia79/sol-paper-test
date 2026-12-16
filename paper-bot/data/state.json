@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "runCount": 135,
-  "lastAttemptAt": 1797390711498,
-  "lastSuccessAt": 1797390711498,
+  "runCount": 136,
+  "lastAttemptAt": 1797430830681,
+  "lastSuccessAt": 1797430830681,
   "lastError": null,
-  "gapCount": 134,
+  "gapCount": 135,
   "maxGapMs": 91287204,
   "initialPrice": 94.83,
   "market": {
-    "price": 55.66,
-    "quotedAt": 1797390709388,
-    "fetchedAt": 1797390711486,
+    "price": 54.69,
+    "quotedAt": 1797430829886,
+    "fetchedAt": 1797430830667,
     "source": "Coinbase Exchange"
   },
   "signal": {
     "ready": false,
-    "bar": 1797390300,
+    "bar": 1797430500,
     "checks": [
       {
         "name": "Upward trend",
         "detail": "9-bar EMA above 21-bar EMA",
-        "pass": true
+        "pass": false
       },
       {
         "name": "Breakout",
@@ -29,21 +29,21 @@
       },
       {
         "name": "Volume",
-        "detail": "0.31× average · requires 1.10×",
-        "pass": false
+        "detail": "1.45× average · requires 1.10×",
+        "pass": true
       },
       {
         "name": "No large chase",
-        "detail": "0.27% six-bar move · maximum 5%",
-        "pass": true
+        "detail": "-0.29% six-bar move · maximum 5%",
+        "pass": false
       },
       {
         "name": "Price drift",
-        "detail": "0.13% from close · maximum 1%",
+        "detail": "0.35% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Breakout condition not met."
+    "reason": "Upward trend condition not met."
   },
   "state": {
     "version": 1,
@@ -58,7 +58,7 @@
     "dayStart": 196.18145332502033,
     "dayEntries": 0,
     "peak": 200,
-    "lastBar": 1797390300,
+    "lastBar": 1797430500,
     "cooldownUntil": 1796874563966,
     "history": [
       {
@@ -600,6 +600,10 @@
       {
         "t": 1797390711498,
         "v": 196.18145332502033
+      },
+      {
+        "t": 1797430830681,
+        "v": 196.18145332502033
       }
     ],
     "trades": [
@@ -695,6 +699,6 @@
       "dailyLoss": 10,
       "drawdownPct": 8
     },
-    "decision": "Breakout condition not met."
+    "decision": "Upward trend condition not met."
   }
 }
