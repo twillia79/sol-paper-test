@@ -1,18 +1,18 @@
 {
   "mode": "paper-only",
   "background": true,
-  "asOf": 1797459280951,
-  "lastAttemptAt": 1797459280948,
-  "lastSuccessAt": 1797459280948,
+  "asOf": 1797474531293,
+  "lastAttemptAt": 1797474531291,
+  "lastSuccessAt": 1797474531291,
   "status": "active",
   "error": null,
-  "runCount": 137,
-  "gapCount": 136,
+  "runCount": 138,
+  "gapCount": 137,
   "maxGapMs": 91287204,
-  "price": 54.23,
+  "price": 55.18,
   "source": "Coinbase Exchange",
-  "equity": 195.90217117148094,
-  "net": -4.097828828519056,
+  "equity": 196.24939009005254,
+  "net": -3.750609909947457,
   "realized": -3.818546674979636,
   "fees": 0.710435666975989,
   "cash": 176.10145332502032,
@@ -24,8 +24,8 @@
   },
   "decision": "Paper entry: volume breakout.",
   "signal": {
-    "ready": true,
-    "bar": 1797458700,
+    "ready": false,
+    "bar": 1797474000,
     "checks": [
       {
         "name": "Upward trend",
@@ -35,27 +35,27 @@
       {
         "name": "Breakout",
         "detail": "Close above previous six highs",
-        "pass": true
+        "pass": false
       },
       {
         "name": "Volume",
-        "detail": "3.25× average · requires 1.10×",
-        "pass": true
+        "detail": "0.76× average · requires 1.10×",
+        "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "0.20% six-bar move · maximum 5%",
+        "detail": "0.22% six-bar move · maximum 5%",
         "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.06% from close · maximum 1%",
+        "detail": "0.02% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Entry conditions met."
+    "reason": "Breakout condition not met."
   },
-  "buyHoldReference": 114.37308868501529,
+  "buyHoldReference": 116.37667404829695,
   "buyHoldCostsIncluded": false,
   "config": {
     "stake": 20,
@@ -616,6 +616,10 @@
     {
       "t": 1797459280948,
       "v": 195.90217117148094
+    },
+    {
+      "t": 1797474531291,
+      "v": 196.24939009005254
     }
   ],
   "trades": [
