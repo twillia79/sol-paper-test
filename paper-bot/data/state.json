@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "runCount": 146,
-  "lastAttemptAt": 1797622963351,
-  "lastSuccessAt": 1797622963351,
+  "runCount": 147,
+  "lastAttemptAt": 1797635153602,
+  "lastSuccessAt": 1797635153602,
   "lastError": null,
-  "gapCount": 145,
+  "gapCount": 146,
   "maxGapMs": 91287204,
   "initialPrice": 94.83,
   "market": {
-    "price": 57.98,
-    "quotedAt": 1797622961709,
-    "fetchedAt": 1797622963337,
+    "price": 57.59,
+    "quotedAt": 1797635152464,
+    "fetchedAt": 1797635153592,
     "source": "Coinbase Exchange"
   },
   "signal": {
     "ready": false,
-    "bar": 1797622500,
+    "bar": 1797634800,
     "checks": [
       {
         "name": "Upward trend",
@@ -29,17 +29,17 @@
       },
       {
         "name": "Volume",
-        "detail": "0.46× average · requires 1.10×",
+        "detail": "0.54× average · requires 1.10×",
         "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "-0.21% six-bar move · maximum 5%",
+        "detail": "-0.29% six-bar move · maximum 5%",
         "pass": false
       },
       {
         "name": "Price drift",
-        "detail": "0.22% from close · maximum 1%",
+        "detail": "0.10% from close · maximum 1%",
         "pass": true
       }
     ],
@@ -58,7 +58,7 @@
     "dayStart": 196.95113779916565,
     "dayEntries": 0,
     "peak": 200,
-    "lastBar": 1797622500,
+    "lastBar": 1797634800,
     "cooldownUntil": 1797521651892,
     "history": [
       {
@@ -643,6 +643,10 @@
       },
       {
         "t": 1797622963351,
+        "v": 196.95113779916565
+      },
+      {
+        "t": 1797635153602,
         "v": 196.95113779916565
       }
     ],
