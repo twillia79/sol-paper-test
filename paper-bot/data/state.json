@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "runCount": 150,
-  "lastAttemptAt": 1797687183289,
+  "runCount": 151,
+  "lastAttemptAt": 1797702583153,
   "lastSuccessAt": 1797687183289,
-  "lastError": null,
+  "lastError": "Source trade timestamp is missing or stale.",
   "gapCount": 149,
   "maxGapMs": 91287204,
   "initialPrice": 94.83,
