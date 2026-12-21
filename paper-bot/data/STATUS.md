@@ -9,9 +9,9 @@ Status: **active**. No real orders or wallet access.
 | Realized P/L | $-3.05 |
 | Assumed fees paid | $0.79 |
 | Cash | $196.95 |
-| Last successful observation | 2026-12-21T15:55:18.127Z |
-| Last attempt | 2026-12-21T15:55:18.127Z |
-| Observations with a gap over 10 minutes | 159 |
+| Last successful observation | 2026-12-21T22:48:10.242Z |
+| Last attempt | 2026-12-21T22:48:10.242Z |
+| Observations with a gap over 10 minutes | 160 |
 
 Decision: Breakout condition not met.
 
