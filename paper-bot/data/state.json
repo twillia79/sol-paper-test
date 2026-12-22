@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "runCount": 163,
-  "lastAttemptAt": 1797910467211,
-  "lastSuccessAt": 1797910467211,
+  "runCount": 164,
+  "lastAttemptAt": 1797936172315,
+  "lastSuccessAt": 1797936172315,
   "lastError": null,
-  "gapCount": 161,
+  "gapCount": 162,
   "maxGapMs": 91287204,
   "initialPrice": 94.83,
   "market": {
-    "price": 57.89,
-    "quotedAt": 1797910465734,
-    "fetchedAt": 1797910467196,
+    "price": 57.78,
+    "quotedAt": 1797936170780,
+    "fetchedAt": 1797936172300,
     "source": "Coinbase Exchange"
   },
   "signal": {
-    "ready": false,
-    "bar": 1797909900,
+    "ready": true,
+    "bar": 1797935700,
     "checks": [
       {
         "name": "Upward trend",
@@ -25,40 +25,45 @@
       {
         "name": "Breakout",
         "detail": "Close above previous six highs",
-        "pass": false
+        "pass": true
       },
       {
         "name": "Volume",
-        "detail": "0.66× average · requires 1.10×",
-        "pass": false
+        "detail": "4.38× average · requires 1.10×",
+        "pass": true
       },
       {
         "name": "No large chase",
-        "detail": "0.14% six-bar move · maximum 5%",
+        "detail": "0.96% six-bar move · maximum 5%",
         "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.10% from close · maximum 1%",
+        "detail": "0.02% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Breakout condition not met."
+    "reason": "Entry conditions met."
   },
   "state": {
     "version": 1,
     "createdAt": 1793544976462,
-    "cash": 196.95113779916565,
-    "position": null,
+    "cash": 176.87113779916564,
+    "position": {
+      "qty": 0.3451052174042083,
+      "cost": 20.08,
+      "openedAt": 1797936172315,
+      "entryPrice": 57.78
+    },
     "realized": -3.0488622008343,
-    "fees": 0.7932331127357042,
+    "fees": 0.8732331127357041,
     "enabled": true,
     "halted": "",
     "day": "2026-12-22",
     "dayStart": 196.95113779916565,
-    "dayEntries": 0,
+    "dayEntries": 1,
     "peak": 200,
-    "lastBar": 1797909900,
+    "lastBar": 1797935700,
     "cooldownUntil": 1797521651892,
     "history": [
       {
@@ -708,6 +713,10 @@
       {
         "t": 1797910467211,
         "v": 196.95113779916565
+      },
+      {
+        "t": 1797936172315,
+        "v": 196.67185564562627
       }
     ],
     "trades": [
@@ -810,6 +819,16 @@
         "fee": 0.08279744575971515,
         "pnl": 0.7696844741453361,
         "reason": "12-hour time exit"
+      },
+      {
+        "t": 1797936172315,
+        "side": "BUY",
+        "qty": 0.3451052174042083,
+        "price": 57.78,
+        "amount": 20.08,
+        "fee": 0.08,
+        "pnl": null,
+        "reason": "Five-minute volume breakout"
       }
     ],
     "config": {
@@ -823,6 +842,6 @@
       "dailyLoss": 10,
       "drawdownPct": 8
     },
-    "decision": "Breakout condition not met."
+    "decision": "Paper entry: volume breakout."
   }
 }
