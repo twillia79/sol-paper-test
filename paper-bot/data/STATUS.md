@@ -4,14 +4,14 @@ Status: **active**. No real orders or wallet access.
 
 | Metric | Value |
 | --- | --- |
-| Simulated equity | $196.67 |
-| Net P/L | $-3.33 |
+| Simulated equity | $196.40 |
+| Net P/L | $-3.60 |
 | Realized P/L | $-3.05 |
 | Assumed fees paid | $0.87 |
 | Cash | $176.87 |
-| Last successful observation | 2026-12-22T10:42:52.315Z |
-| Last attempt | 2026-12-22T10:42:52.315Z |
-| Observations with a gap over 10 minutes | 162 |
+| Last successful observation | 2026-12-22T17:41:35.591Z |
+| Last attempt | 2026-12-22T17:41:35.591Z |
+| Observations with a gap over 10 minutes | 163 |
 
 Decision: Paper entry: volume breakout.
 
