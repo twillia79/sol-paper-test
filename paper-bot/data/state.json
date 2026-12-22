@@ -1,70 +1,65 @@
 {
   "schema": 1,
-  "runCount": 165,
-  "lastAttemptAt": 1797961295591,
-  "lastSuccessAt": 1797961295591,
+  "runCount": 166,
+  "lastAttemptAt": 1797978472515,
+  "lastSuccessAt": 1797978472515,
   "lastError": null,
-  "gapCount": 163,
+  "gapCount": 164,
   "maxGapMs": 91287204,
   "initialPrice": 94.83,
   "market": {
-    "price": 56.99,
-    "quotedAt": 1797961293857,
-    "fetchedAt": 1797961295580,
+    "price": 62.07,
+    "quotedAt": 1797978471026,
+    "fetchedAt": 1797978472504,
     "source": "Coinbase Exchange"
   },
   "signal": {
     "ready": false,
-    "bar": 1797960900,
+    "bar": 1797978000,
     "checks": [
       {
         "name": "Upward trend",
         "detail": "9-bar EMA above 21-bar EMA",
-        "pass": false
+        "pass": true
       },
       {
         "name": "Breakout",
         "detail": "Close above previous six highs",
-        "pass": false
+        "pass": true
       },
       {
         "name": "Volume",
-        "detail": "1.03× average · requires 1.10×",
+        "detail": "0.72× average · requires 1.10×",
         "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "-0.40% six-bar move · maximum 5%",
-        "pass": false
+        "detail": "1.65% six-bar move · maximum 5%",
+        "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.05% from close · maximum 1%",
+        "detail": "0.21% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Upward trend condition not met."
+    "reason": "Volume condition not met."
   },
   "state": {
     "version": 1,
     "createdAt": 1793544976462,
-    "cash": 176.87113779916564,
-    "position": {
-      "qty": 0.3451052174042083,
-      "cost": 20.08,
-      "openedAt": 1797936172315,
-      "entryPrice": 57.78
-    },
-    "realized": -3.0488622008343,
-    "fees": 0.8732331127357041,
+    "cash": 198.14348734450675,
+    "position": null,
+    "realized": -1.8565126554931695,
+    "fees": 0.9573023691409432,
     "enabled": true,
     "halted": "",
     "day": "2026-12-22",
     "dayStart": 196.95113779916565,
     "dayEntries": 1,
     "peak": 200,
-    "lastBar": 1797960900,
-    "cooldownUntil": 1797521651892,
+    "lastBar": 1797978000,
+    "cooldownUntil": 1797979072515,
     "history": [
       {
         "t": 1793544976462,
@@ -721,6 +716,10 @@
       {
         "t": 1797961295591,
         "v": 196.40085586890933
+      },
+      {
+        "t": 1797978472515,
+        "v": 198.14348734450675
       }
     ],
     "trades": [
@@ -833,6 +832,16 @@
         "fee": 0.08,
         "pnl": null,
         "reason": "Five-minute volume breakout"
+      },
+      {
+        "t": 1797978472515,
+        "side": "SELL",
+        "qty": 0.3451052174042083,
+        "price": 62.07,
+        "amount": 21.27234954534113,
+        "fee": 0.08406925640523912,
+        "pnl": 1.1923495453411306,
+        "reason": "Profit target"
       }
     ],
     "config": {
@@ -846,6 +855,6 @@
       "dailyLoss": 10,
       "drawdownPct": 8
     },
-    "decision": "Paper entry: volume breakout."
+    "decision": "Ten-minute cooldown after the last exit."
   }
 }
