@@ -1,49 +1,49 @@
 {
   "schema": 1,
-  "runCount": 166,
-  "lastAttemptAt": 1797978472515,
-  "lastSuccessAt": 1797978472515,
+  "runCount": 167,
+  "lastAttemptAt": 1797993789211,
+  "lastSuccessAt": 1797993789211,
   "lastError": null,
-  "gapCount": 164,
+  "gapCount": 165,
   "maxGapMs": 91287204,
   "initialPrice": 94.83,
   "market": {
-    "price": 62.07,
-    "quotedAt": 1797978471026,
-    "fetchedAt": 1797978472504,
+    "price": 58.39,
+    "quotedAt": 1797993788731,
+    "fetchedAt": 1797993789203,
     "source": "Coinbase Exchange"
   },
   "signal": {
     "ready": false,
-    "bar": 1797978000,
+    "bar": 1797993300,
     "checks": [
       {
         "name": "Upward trend",
         "detail": "9-bar EMA above 21-bar EMA",
-        "pass": true
+        "pass": false
       },
       {
         "name": "Breakout",
         "detail": "Close above previous six highs",
-        "pass": true
-      },
-      {
-        "name": "Volume",
-        "detail": "0.72× average · requires 1.10×",
         "pass": false
       },
       {
+        "name": "Volume",
+        "detail": "1.90× average · requires 1.10×",
+        "pass": true
+      },
+      {
         "name": "No large chase",
-        "detail": "1.65% six-bar move · maximum 5%",
+        "detail": "0.22% six-bar move · maximum 5%",
         "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.21% from close · maximum 1%",
+        "detail": "0.10% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Volume condition not met."
+    "reason": "Upward trend condition not met."
   },
   "state": {
     "version": 1,
@@ -54,11 +54,11 @@
     "fees": 0.9573023691409432,
     "enabled": true,
     "halted": "",
-    "day": "2026-12-22",
-    "dayStart": 196.95113779916565,
-    "dayEntries": 1,
+    "day": "2026-12-23",
+    "dayStart": 198.14348734450675,
+    "dayEntries": 0,
     "peak": 200,
-    "lastBar": 1797978000,
+    "lastBar": 1797993300,
     "cooldownUntil": 1797979072515,
     "history": [
       {
@@ -720,6 +720,10 @@
       {
         "t": 1797978472515,
         "v": 198.14348734450675
+      },
+      {
+        "t": 1797993789211,
+        "v": 198.14348734450675
       }
     ],
     "trades": [
@@ -855,6 +859,6 @@
       "dailyLoss": 10,
       "drawdownPct": 8
     },
-    "decision": "Ten-minute cooldown after the last exit."
+    "decision": "Upward trend condition not met."
   }
 }
