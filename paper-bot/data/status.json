@@ -1,15 +1,15 @@
 {
   "mode": "paper-only",
   "background": true,
-  "asOf": 1798061311570,
-  "lastAttemptAt": 1798061311568,
-  "lastSuccessAt": 1798061311568,
+  "asOf": 1798076516213,
+  "lastAttemptAt": 1798076516210,
+  "lastSuccessAt": 1798076516210,
   "status": "active",
   "error": null,
-  "runCount": 170,
-  "gapCount": 168,
+  "runCount": 171,
+  "gapCount": 169,
   "maxGapMs": 91287204,
-  "price": 58.69,
+  "price": 59.03,
   "source": "Coinbase Exchange",
   "equity": 198.14348734450675,
   "net": -1.8565126554932476,
@@ -17,15 +17,15 @@
   "fees": 0.9573023691409432,
   "cash": 198.14348734450675,
   "position": null,
-  "decision": "Upward trend condition not met.",
+  "decision": "Breakout condition not met.",
   "signal": {
     "ready": false,
-    "bar": 1798060800,
+    "bar": 1798076100,
     "checks": [
       {
         "name": "Upward trend",
         "detail": "9-bar EMA above 21-bar EMA",
-        "pass": false
+        "pass": true
       },
       {
         "name": "Breakout",
@@ -34,23 +34,23 @@
       },
       {
         "name": "Volume",
-        "detail": "1.05× average · requires 1.10×",
+        "detail": "0.36× average · requires 1.10×",
         "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "-0.98% six-bar move · maximum 5%",
-        "pass": false
+        "detail": "0.25% six-bar move · maximum 5%",
+        "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.17% from close · maximum 1%",
+        "detail": "0.10% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Upward trend condition not met."
+    "reason": "Breakout condition not met."
   },
-  "buyHoldReference": 123.77939470631657,
+  "buyHoldReference": 124.49646736264896,
   "buyHoldCostsIncluded": false,
   "config": {
     "stake": 20,
@@ -738,6 +738,10 @@
     },
     {
       "t": 1798061311568,
+      "v": 198.14348734450675
+    },
+    {
+      "t": 1798076516210,
       "v": 198.14348734450675
     }
   ],
