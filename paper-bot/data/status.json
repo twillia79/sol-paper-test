@@ -1,18 +1,18 @@
 {
   "mode": "paper-only",
   "background": true,
-  "asOf": 1798124981699,
-  "lastAttemptAt": 1798124981696,
-  "lastSuccessAt": 1798124981696,
+  "asOf": 1798144659526,
+  "lastAttemptAt": 1798144659523,
+  "lastSuccessAt": 1798144659523,
   "status": "active",
   "error": null,
-  "runCount": 173,
-  "gapCount": 171,
+  "runCount": 174,
+  "gapCount": 172,
   "maxGapMs": 91287204,
-  "price": 61.48,
+  "price": 59.96,
   "source": "Coinbase Exchange",
-  "equity": 197.8642051909674,
-  "net": -2.1357948090326033,
+  "equity": 197.3741679247569,
+  "net": -2.625832075243096,
   "realized": -1.8565126554931695,
   "fees": 1.0373023691409433,
   "cash": 178.06348734450677,
@@ -24,38 +24,38 @@
   },
   "decision": "Paper entry: volume breakout.",
   "signal": {
-    "ready": true,
-    "bar": 1798124400,
+    "ready": false,
+    "bar": 1798144200,
     "checks": [
       {
         "name": "Upward trend",
         "detail": "9-bar EMA above 21-bar EMA",
-        "pass": true
+        "pass": false
       },
       {
         "name": "Breakout",
         "detail": "Close above previous six highs",
-        "pass": true
+        "pass": false
       },
       {
         "name": "Volume",
-        "detail": "2.70× average · requires 1.10×",
-        "pass": true
+        "detail": "0.30× average · requires 1.10×",
+        "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "1.64% six-bar move · maximum 5%",
+        "detail": "0.23% six-bar move · maximum 5%",
         "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.38% from close · maximum 1%",
+        "detail": "0.07% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Entry conditions met."
+    "reason": "Upward trend condition not met."
   },
-  "buyHoldReference": 129.66360856269114,
+  "buyHoldReference": 126.45787198144048,
   "buyHoldCostsIncluded": false,
   "config": {
     "stake": 20,
@@ -756,6 +756,10 @@
     {
       "t": 1798124981696,
       "v": 197.8642051909674
+    },
+    {
+      "t": 1798144659523,
+      "v": 197.3741679247569
     }
   ],
   "trades": [
