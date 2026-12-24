@@ -1,26 +1,31 @@
 {
   "mode": "paper-only",
   "background": true,
-  "asOf": 1798098797207,
-  "lastAttemptAt": 1798098797205,
-  "lastSuccessAt": 1798098797205,
+  "asOf": 1798124981699,
+  "lastAttemptAt": 1798124981696,
+  "lastSuccessAt": 1798124981696,
   "status": "active",
   "error": null,
-  "runCount": 172,
-  "gapCount": 170,
+  "runCount": 173,
+  "gapCount": 171,
   "maxGapMs": 91287204,
-  "price": 59.61,
+  "price": 61.48,
   "source": "Coinbase Exchange",
-  "equity": 198.14348734450675,
-  "net": -1.8565126554932476,
+  "equity": 197.8642051909674,
+  "net": -2.1357948090326033,
   "realized": -1.8565126554931695,
-  "fees": 0.9573023691409432,
-  "cash": 198.14348734450675,
-  "position": null,
-  "decision": "Breakout condition not met.",
+  "fees": 1.0373023691409433,
+  "cash": 178.06348734450677,
+  "position": {
+    "qty": 0.324336035484957,
+    "cost": 20.08,
+    "openedAt": 1798124981696,
+    "entryPrice": 61.48
+  },
+  "decision": "Paper entry: volume breakout.",
   "signal": {
-    "ready": false,
-    "bar": 1798098300,
+    "ready": true,
+    "bar": 1798124400,
     "checks": [
       {
         "name": "Upward trend",
@@ -30,27 +35,27 @@
       {
         "name": "Breakout",
         "detail": "Close above previous six highs",
-        "pass": false
+        "pass": true
       },
       {
         "name": "Volume",
-        "detail": "0.05× average · requires 1.10×",
-        "pass": false
+        "detail": "2.70× average · requires 1.10×",
+        "pass": true
       },
       {
         "name": "No large chase",
-        "detail": "0.22% six-bar move · maximum 5%",
+        "detail": "1.64% six-bar move · maximum 5%",
         "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.18% from close · maximum 1%",
+        "detail": "0.38% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Breakout condition not met."
+    "reason": "Entry conditions met."
   },
-  "buyHoldReference": 125.71970895286302,
+  "buyHoldReference": 129.66360856269114,
   "buyHoldCostsIncluded": false,
   "config": {
     "stake": 20,
@@ -747,6 +752,10 @@
     {
       "t": 1798098797205,
       "v": 198.14348734450675
+    },
+    {
+      "t": 1798124981696,
+      "v": 197.8642051909674
     }
   ],
   "trades": [
@@ -869,6 +878,16 @@
       "fee": 0.08406925640523912,
       "pnl": 1.1923495453411306,
       "reason": "Profit target"
+    },
+    {
+      "t": 1798124981696,
+      "side": "BUY",
+      "qty": 0.324336035484957,
+      "price": 61.48,
+      "amount": 20.08,
+      "fee": 0.08,
+      "pnl": null,
+      "reason": "Five-minute volume breakout"
     }
   ]
 }
