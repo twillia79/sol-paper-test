@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "runCount": 176,
-  "lastAttemptAt": 1798181963316,
-  "lastSuccessAt": 1798181963316,
+  "runCount": 177,
+  "lastAttemptAt": 1798209306930,
+  "lastSuccessAt": 1798209306930,
   "lastError": null,
-  "gapCount": 174,
+  "gapCount": 175,
   "maxGapMs": 91287204,
   "initialPrice": 94.83,
   "market": {
-    "price": 61.67,
-    "quotedAt": 1798181962621,
-    "fetchedAt": 1798181963306,
+    "price": 61.53,
+    "quotedAt": 1798209303408,
+    "fetchedAt": 1798209306921,
     "source": "Coinbase Exchange"
   },
   "signal": {
     "ready": false,
-    "bar": 1798181400,
+    "bar": 1798209000,
     "checks": [
       {
         "name": "Upward trend",
         "detail": "9-bar EMA above 21-bar EMA",
-        "pass": true
+        "pass": false
       },
       {
         "name": "Breakout",
@@ -29,21 +29,21 @@
       },
       {
         "name": "Volume",
-        "detail": "0.68× average · requires 1.10×",
+        "detail": "0.50× average · requires 1.10×",
         "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "0.03% six-bar move · maximum 5%",
+        "detail": "0.10% six-bar move · maximum 5%",
         "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.02% from close · maximum 1%",
+        "detail": "0.18% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Breakout condition not met."
+    "reason": "Upward trend condition not met."
   },
   "state": {
     "version": 1,
@@ -58,7 +58,7 @@
     "dayStart": 197.7997266033081,
     "dayEntries": 0,
     "peak": 200,
-    "lastBar": 1798181400,
+    "lastBar": 1798209000,
     "cooldownUntil": 1798182563316,
     "history": [
       {
@@ -760,6 +760,10 @@
       {
         "t": 1798181963316,
         "v": 197.9254598492437
+      },
+      {
+        "t": 1798209306930,
+        "v": 197.9254598492437
       }
     ],
     "trades": [
@@ -915,6 +919,6 @@
       "dailyLoss": 10,
       "drawdownPct": 8
     },
-    "decision": "Ten-minute cooldown after the last exit."
+    "decision": "Upward trend condition not met."
   }
 }
