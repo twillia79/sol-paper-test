@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "runCount": 175,
-  "lastAttemptAt": 1798159327127,
-  "lastSuccessAt": 1798159327127,
+  "runCount": 176,
+  "lastAttemptAt": 1798181963316,
+  "lastSuccessAt": 1798181963316,
   "lastError": null,
-  "gapCount": 173,
+  "gapCount": 174,
   "maxGapMs": 91287204,
   "initialPrice": 94.83,
   "market": {
-    "price": 61.28,
-    "quotedAt": 1798159325568,
-    "fetchedAt": 1798159327117,
+    "price": 61.67,
+    "quotedAt": 1798181962621,
+    "fetchedAt": 1798181963306,
     "source": "Coinbase Exchange"
   },
   "signal": {
     "ready": false,
-    "bar": 1798158900,
+    "bar": 1798181400,
     "checks": [
       {
         "name": "Upward trend",
@@ -29,17 +29,17 @@
       },
       {
         "name": "Volume",
-        "detail": "0.05× average · requires 1.10×",
+        "detail": "0.68× average · requires 1.10×",
         "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "0.33% six-bar move · maximum 5%",
+        "detail": "0.03% six-bar move · maximum 5%",
         "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.03% from close · maximum 1%",
+        "detail": "0.02% from close · maximum 1%",
         "pass": true
       }
     ],
@@ -48,23 +48,18 @@
   "state": {
     "version": 1,
     "createdAt": 1793544976462,
-    "cash": 178.06348734450677,
-    "position": {
-      "qty": 0.324336035484957,
-      "cost": 20.08,
-      "openedAt": 1798124981696,
-      "entryPrice": 61.48
-    },
-    "realized": -1.8565126554931695,
-    "fees": 1.0373023691409433,
+    "cash": 197.9254598492437,
+    "position": null,
+    "realized": -2.0745401507562384,
+    "fees": 1.11712776283624,
     "enabled": true,
     "halted": "",
     "day": "2026-12-25",
     "dayStart": 197.7997266033081,
     "dayEntries": 0,
     "peak": 200,
-    "lastBar": 1798158900,
-    "cooldownUntil": 1797979072515,
+    "lastBar": 1798181400,
+    "cooldownUntil": 1798182563316,
     "history": [
       {
         "t": 1793544976462,
@@ -761,6 +756,10 @@
       {
         "t": 1798159327127,
         "v": 197.7997266033081
+      },
+      {
+        "t": 1798181963316,
+        "v": 197.9254598492437
       }
     ],
     "trades": [
@@ -893,6 +892,16 @@
         "fee": 0.08,
         "pnl": null,
         "reason": "Five-minute volume breakout"
+      },
+      {
+        "t": 1798181963316,
+        "side": "SELL",
+        "qty": 0.324336035484957,
+        "price": 61.67,
+        "amount": 19.86197250473693,
+        "fee": 0.07982539369529669,
+        "pnl": -0.21802749526306897,
+        "reason": "12-hour time exit"
       }
     ],
     "config": {
@@ -906,6 +915,6 @@
       "dailyLoss": 10,
       "drawdownPct": 8
     },
-    "decision": "Paper entry: volume breakout."
+    "decision": "Ten-minute cooldown after the last exit."
   }
 }
