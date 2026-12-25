@@ -1,18 +1,18 @@
 {
   "mode": "paper-only",
   "background": true,
-  "asOf": 1798144659526,
-  "lastAttemptAt": 1798144659523,
-  "lastSuccessAt": 1798144659523,
+  "asOf": 1798159327129,
+  "lastAttemptAt": 1798159327127,
+  "lastSuccessAt": 1798159327127,
   "status": "active",
   "error": null,
-  "runCount": 174,
-  "gapCount": 172,
+  "runCount": 175,
+  "gapCount": 173,
   "maxGapMs": 91287204,
-  "price": 59.96,
+  "price": 61.28,
   "source": "Coinbase Exchange",
-  "equity": 197.3741679247569,
-  "net": -2.625832075243096,
+  "equity": 197.7997266033081,
+  "net": -2.200273396691898,
   "realized": -1.8565126554931695,
   "fees": 1.0373023691409433,
   "cash": 178.06348734450677,
@@ -25,12 +25,12 @@
   "decision": "Paper entry: volume breakout.",
   "signal": {
     "ready": false,
-    "bar": 1798144200,
+    "bar": 1798158900,
     "checks": [
       {
         "name": "Upward trend",
         "detail": "9-bar EMA above 21-bar EMA",
-        "pass": false
+        "pass": true
       },
       {
         "name": "Breakout",
@@ -39,23 +39,23 @@
       },
       {
         "name": "Volume",
-        "detail": "0.30× average · requires 1.10×",
+        "detail": "0.05× average · requires 1.10×",
         "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "0.23% six-bar move · maximum 5%",
+        "detail": "0.33% six-bar move · maximum 5%",
         "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.07% from close · maximum 1%",
+        "detail": "0.03% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Upward trend condition not met."
+    "reason": "Breakout condition not met."
   },
-  "buyHoldReference": 126.45787198144048,
+  "buyHoldReference": 129.24180111778972,
   "buyHoldCostsIncluded": false,
   "config": {
     "stake": 20,
@@ -760,6 +760,10 @@
     {
       "t": 1798144659523,
       "v": 197.3741679247569
+    },
+    {
+      "t": 1798159327127,
+      "v": 197.7997266033081
     }
   ],
   "trades": [
