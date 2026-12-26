@@ -9,10 +9,10 @@ Status: **active**. No real orders or wallet access.
 | Realized P/L | $-2.07 |
 | Assumed fees paid | $1.12 |
 | Cash | $197.93 |
-| Last successful observation | 2026-12-25T23:52:28.378Z |
-| Last attempt | 2026-12-25T23:52:28.378Z |
-| Observations with a gap over 10 minutes | 177 |
+| Last successful observation | 2026-12-26T03:27:05.267Z |
+| Last attempt | 2026-12-26T03:27:05.267Z |
+| Observations with a gap over 10 minutes | 178 |
 
-Decision: Breakout condition not met.
+Decision: Upward trend condition not met.
 
 The scheduler can be late or skip runs. Stops are evaluated at the next observed price; no missed fills are invented. Indicative SOL/USD prices can differ from on-chain swaps. Profitability is unproven.
