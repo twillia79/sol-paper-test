@@ -1,15 +1,15 @@
 {
   "mode": "paper-only",
   "background": true,
-  "asOf": 1798316536627,
-  "lastAttemptAt": 1798316536623,
-  "lastSuccessAt": 1798316536623,
+  "asOf": 1798328927561,
+  "lastAttemptAt": 1798328927514,
+  "lastSuccessAt": 1798328927514,
   "status": "active",
   "error": null,
-  "runCount": 183,
-  "gapCount": 181,
+  "runCount": 184,
+  "gapCount": 182,
   "maxGapMs": 91287204,
-  "price": 60.1,
+  "price": 59.96,
   "source": "Coinbase Exchange",
   "equity": 197.9254598492437,
   "net": -2.0745401507562917,
@@ -17,15 +17,15 @@
   "fees": 1.11712776283624,
   "cash": 197.9254598492437,
   "position": null,
-  "decision": "Upward trend condition not met.",
+  "decision": "Breakout condition not met.",
   "signal": {
     "ready": false,
-    "bar": 1798316100,
+    "bar": 1798328400,
     "checks": [
       {
         "name": "Upward trend",
         "detail": "9-bar EMA above 21-bar EMA",
-        "pass": false
+        "pass": true
       },
       {
         "name": "Breakout",
@@ -34,23 +34,23 @@
       },
       {
         "name": "Volume",
-        "detail": "0.27× average · requires 1.10×",
+        "detail": "0.76× average · requires 1.10×",
         "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "-0.27% six-bar move · maximum 5%",
-        "pass": false
+        "detail": "0.22% six-bar move · maximum 5%",
+        "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.00% from close · maximum 1%",
+        "detail": "0.05% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Upward trend condition not met."
+    "reason": "Breakout condition not met."
   },
-  "buyHoldReference": 126.75313719287146,
+  "buyHoldReference": 126.45787198144048,
   "buyHoldCostsIncluded": false,
   "config": {
     "stake": 20,
@@ -790,6 +790,10 @@
     },
     {
       "t": 1798316536623,
+      "v": 197.9254598492437
+    },
+    {
+      "t": 1798328927514,
       "v": 197.9254598492437
     }
   ],
