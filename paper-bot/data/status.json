@@ -1,15 +1,15 @@
 {
   "mode": "paper-only",
   "background": true,
-  "asOf": 1798534034727,
-  "lastAttemptAt": 1798534034725,
-  "lastSuccessAt": 1798534034725,
+  "asOf": 1798562920099,
+  "lastAttemptAt": 1798562920096,
+  "lastSuccessAt": 1798562920096,
   "status": "active",
   "error": null,
-  "runCount": 193,
-  "gapCount": 191,
+  "runCount": 194,
+  "gapCount": 192,
   "maxGapMs": 91287204,
-  "price": 59.88,
+  "price": 59.67,
   "source": "Coinbase Exchange",
   "equity": 197.9254598492437,
   "net": -2.0745401507562917,
@@ -17,40 +17,40 @@
   "fees": 1.11712776283624,
   "cash": 197.9254598492437,
   "position": null,
-  "decision": "Upward trend condition not met.",
+  "decision": "Breakout condition not met.",
   "signal": {
     "ready": false,
-    "bar": 1798533600,
+    "bar": 1798562400,
     "checks": [
       {
         "name": "Upward trend",
         "detail": "9-bar EMA above 21-bar EMA",
-        "pass": false
+        "pass": true
       },
       {
         "name": "Breakout",
         "detail": "Close above previous six highs",
-        "pass": true
+        "pass": false
       },
       {
         "name": "Volume",
-        "detail": "0.60× average · requires 1.10×",
+        "detail": "0.54× average · requires 1.10×",
         "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "0.55% six-bar move · maximum 5%",
+        "detail": "0.56% six-bar move · maximum 5%",
         "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.13% from close · maximum 1%",
+        "detail": "0.18% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Upward trend condition not met."
+    "reason": "Breakout condition not met."
   },
-  "buyHoldReference": 126.28914900347992,
+  "buyHoldReference": 125.84625118633345,
   "buyHoldCostsIncluded": false,
   "config": {
     "stake": 20,
@@ -830,6 +830,10 @@
     },
     {
       "t": 1798534034725,
+      "v": 197.9254598492437
+    },
+    {
+      "t": 1798562920096,
       "v": 197.9254598492437
     }
   ],
