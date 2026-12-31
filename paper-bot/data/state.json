@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "runCount": 200,
-  "lastAttemptAt": 1798687215666,
-  "lastSuccessAt": 1798687215666,
+  "runCount": 201,
+  "lastAttemptAt": 1798715813130,
+  "lastSuccessAt": 1798715813130,
   "lastError": null,
-  "gapCount": 198,
+  "gapCount": 199,
   "maxGapMs": 91287204,
   "initialPrice": 94.83,
   "market": {
-    "price": 61.22,
-    "quotedAt": 1798687213864,
-    "fetchedAt": 1798687215650,
+    "price": 60.9,
+    "quotedAt": 1798715807668,
+    "fetchedAt": 1798715813119,
     "source": "Coinbase Exchange"
   },
   "signal": {
     "ready": false,
-    "bar": 1798686900,
+    "bar": 1798715400,
     "checks": [
       {
         "name": "Upward trend",
@@ -25,25 +25,25 @@
       {
         "name": "Breakout",
         "detail": "Close above previous six highs",
-        "pass": false
+        "pass": true
       },
       {
         "name": "Volume",
-        "detail": "0.39× average · requires 1.10×",
+        "detail": "0.66× average · requires 1.10×",
         "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "-0.18% six-bar move · maximum 5%",
-        "pass": false
+        "detail": "0.18% six-bar move · maximum 5%",
+        "pass": true
       },
       {
         "name": "Price drift",
-        "detail": "0.10% from close · maximum 1%",
+        "detail": "0.03% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Breakout condition not met."
+    "reason": "Volume condition not met."
   },
   "state": {
     "version": 1,
@@ -58,7 +58,7 @@
     "dayStart": 197.9254598492437,
     "dayEntries": 0,
     "peak": 200,
-    "lastBar": 1798686900,
+    "lastBar": 1798715400,
     "cooldownUntil": 1798182563316,
     "history": [
       {
@@ -856,6 +856,10 @@
       {
         "t": 1798687215666,
         "v": 197.9254598492437
+      },
+      {
+        "t": 1798715813130,
+        "v": 197.9254598492437
       }
     ],
     "trades": [
@@ -1011,6 +1015,6 @@
       "dailyLoss": 10,
       "drawdownPct": 8
     },
-    "decision": "Breakout condition not met."
+    "decision": "Volume condition not met."
   }
 }
