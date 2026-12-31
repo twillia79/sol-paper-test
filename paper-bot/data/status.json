@@ -1,15 +1,15 @@
 {
   "mode": "paper-only",
   "background": true,
-  "asOf": 1798671355839,
-  "lastAttemptAt": 1798671355835,
-  "lastSuccessAt": 1798671355835,
+  "asOf": 1798687215670,
+  "lastAttemptAt": 1798687215666,
+  "lastSuccessAt": 1798687215666,
   "status": "active",
   "error": null,
-  "runCount": 199,
-  "gapCount": 197,
+  "runCount": 200,
+  "gapCount": 198,
   "maxGapMs": 91287204,
-  "price": 59.83,
+  "price": 61.22,
   "source": "Coinbase Exchange",
   "equity": 197.9254598492437,
   "net": -2.0745401507562917,
@@ -20,7 +20,7 @@
   "decision": "Breakout condition not met.",
   "signal": {
     "ready": false,
-    "bar": 1798671000,
+    "bar": 1798686900,
     "checks": [
       {
         "name": "Upward trend",
@@ -34,23 +34,23 @@
       },
       {
         "name": "Volume",
-        "detail": "0.81× average · requires 1.10×",
+        "detail": "0.39× average · requires 1.10×",
         "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "-0.23% six-bar move · maximum 5%",
+        "detail": "-0.18% six-bar move · maximum 5%",
         "pass": false
       },
       {
         "name": "Price drift",
-        "detail": "0.03% from close · maximum 1%",
+        "detail": "0.10% from close · maximum 1%",
         "pass": true
       }
     ],
     "reason": "Breakout condition not met."
   },
-  "buyHoldReference": 126.18369714225456,
+  "buyHoldReference": 129.1152588843193,
   "buyHoldCostsIncluded": false,
   "config": {
     "stake": 20,
@@ -854,6 +854,10 @@
     },
     {
       "t": 1798671355835,
+      "v": 197.9254598492437
+    },
+    {
+      "t": 1798687215666,
       "v": 197.9254598492437
     }
   ],
