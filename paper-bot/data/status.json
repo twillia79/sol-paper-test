@@ -1,15 +1,15 @@
 {
   "mode": "paper-only",
   "background": true,
-  "asOf": 1798715813133,
-  "lastAttemptAt": 1798715813130,
-  "lastSuccessAt": 1798715813130,
+  "asOf": 1798743098554,
+  "lastAttemptAt": 1798743098552,
+  "lastSuccessAt": 1798743098552,
   "status": "active",
   "error": null,
-  "runCount": 201,
-  "gapCount": 199,
+  "runCount": 202,
+  "gapCount": 200,
   "maxGapMs": 91287204,
-  "price": 60.9,
+  "price": 59.06,
   "source": "Coinbase Exchange",
   "equity": 197.9254598492437,
   "net": -2.0745401507562917,
@@ -17,40 +17,40 @@
   "fees": 1.11712776283624,
   "cash": 197.9254598492437,
   "position": null,
-  "decision": "Volume condition not met.",
+  "decision": "Upward trend condition not met.",
   "signal": {
     "ready": false,
-    "bar": 1798715400,
+    "bar": 1798742700,
     "checks": [
       {
         "name": "Upward trend",
         "detail": "9-bar EMA above 21-bar EMA",
-        "pass": true
+        "pass": false
       },
       {
         "name": "Breakout",
         "detail": "Close above previous six highs",
-        "pass": true
+        "pass": false
       },
       {
         "name": "Volume",
-        "detail": "0.66× average · requires 1.10×",
+        "detail": "0.74× average · requires 1.10×",
         "pass": false
       },
       {
         "name": "No large chase",
-        "detail": "0.18% six-bar move · maximum 5%",
-        "pass": true
+        "detail": "-0.35% six-bar move · maximum 5%",
+        "pass": false
       },
       {
         "name": "Price drift",
-        "detail": "0.03% from close · maximum 1%",
+        "detail": "0.10% from close · maximum 1%",
         "pass": true
       }
     ],
-    "reason": "Volume condition not met."
+    "reason": "Upward trend condition not met."
   },
-  "buyHoldReference": 128.44036697247708,
+  "buyHoldReference": 124.55973847938417,
   "buyHoldCostsIncluded": false,
   "config": {
     "stake": 20,
@@ -862,6 +862,10 @@
     },
     {
       "t": 1798715813130,
+      "v": 197.9254598492437
+    },
+    {
+      "t": 1798743098552,
       "v": 197.9254598492437
     }
   ],
